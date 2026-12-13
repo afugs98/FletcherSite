@@ -20,7 +20,7 @@
 <rect x="452" y="40" width="476" height="44" rx="22" fill="#212121" stroke="#41b6e6" stroke-width="1.5"/>
 <use href="#next" transform="translate(478 62) scale(1)"/>
 <text x="498" y="67" class="pri" font-size="15" font-weight="600">Building the MVP</text>
-<text x="928" y="106" class="sec" font-size="12" text-anchor="end">Updated Dec 13, 2026, 2:06 PM Denver</text>
+<text x="928" y="106" class="sec" font-size="12" text-anchor="end">Updated Dec 13, 2026, 2:12 PM Denver</text>
 <rect x="32" y="124" width="896" height="120" rx="14" class="card"/>
 <text x="52" y="150" class="cap" >PHASES</text>
 <line x1="120" x2="300" y1="184" y2="184" stroke="#41b6e6" stroke-width="3"/>
@@ -56,12 +56,12 @@
 <text x="280" y="284" class="cap" >GITHUB</text>
 <use href="#done" transform="translate(290 316) scale(1.2)"/>
 <text x="310" y="322" class="pri" font-size="18" font-weight="700">Connected</text>
-<text x="280" y="344" class="sec" font-size="11">afugs98/FletcherSite, nothing pushed</text>
+<text x="280" y="344" class="sec" font-size="11">afugs98/FletcherSite, pushed often</text>
 <rect x="488" y="260" width="212" height="96" rx="14" class="card"/>
 <text x="508" y="284" class="cap" >CHECKS</text>
-<use href="#todo" transform="translate(518 316) scale(1.2)"/>
-<text x="538" y="322" class="pri" font-size="18" font-weight="700">Not run</text>
-<text x="508" y="344" class="sec" font-size="11">types, build, API, browser</text>
+<use href="#next" transform="translate(518 316) scale(1.2)"/>
+<text x="538" y="322" class="pri" font-size="18" font-weight="700">Server passed</text>
+<text x="508" y="344" class="sec" font-size="11">interface checks come next</text>
 <rect x="716" y="260" width="212" height="96" rx="14" class="card"/>
 <text x="736" y="284" class="cap" >MAPBOX</text>
 <use href="#wait" transform="translate(746 316) scale(1.2)"/>
@@ -88,54 +88,54 @@
 <text x="52" y="478" class="sec" font-size="11.5">This file, kept current as work moves</text>
 <use href="#done" transform="translate(600 464) scale(1)"/>
 <use href="#done" transform="translate(690 464) scale(1)"/>
-<use href="#todo" transform="translate(780 464) scale(1)"/>
+<use href="#done" transform="translate(780 464) scale(1)"/>
 <use href="#later" transform="translate(870 464) scale(1)"/>
 <line x1="52" x2="908" y1="486" y2="486" stroke="#2f2f2f"/>
 <text x="52" y="505" class="pri" font-size="14.5" font-weight="600">Evergreen and Georgetown pins</text>
 <text x="52" y="522" class="sec" font-size="11.5">Details checked on official pages</text>
-<use href="#next" transform="translate(600 508) scale(1)"/>
-<use href="#todo" transform="translate(690 508) scale(1)"/>
-<use href="#todo" transform="translate(780 508) scale(1)"/>
+<use href="#done" transform="translate(600 508) scale(1)"/>
+<use href="#done" transform="translate(690 508) scale(1)"/>
+<use href="#done" transform="translate(780 508) scale(1)"/>
 <use href="#todo" transform="translate(870 508) scale(1)"/>
 <line x1="52" x2="908" y1="530" y2="530" stroke="#2f2f2f"/>
 <text x="52" y="549" class="pri" font-size="14.5" font-weight="600">Shared pin storage</text>
 <text x="52" y="566" class="sec" font-size="11.5">Everyone sees the same spots</text>
-<use href="#next" transform="translate(600 552) scale(1)"/>
-<use href="#todo" transform="translate(690 552) scale(1)"/>
-<use href="#todo" transform="translate(780 552) scale(1)"/>
+<use href="#done" transform="translate(600 552) scale(1)"/>
+<use href="#done" transform="translate(690 552) scale(1)"/>
+<use href="#done" transform="translate(780 552) scale(1)"/>
 <use href="#todo" transform="translate(870 552) scale(1)"/>
 <line x1="52" x2="908" y1="574" y2="574" stroke="#2f2f2f"/>
 <text x="52" y="593" class="pri" font-size="14.5" font-weight="600">Map and pins</text>
 <text x="52" y="610" class="sec" font-size="11.5">Green open, red closed, gray no report</text>
-<use href="#todo" transform="translate(600 596) scale(1)"/>
+<use href="#next" transform="translate(600 596) scale(1)"/>
 <use href="#todo" transform="translate(690 596) scale(1)"/>
 <use href="#todo" transform="translate(780 596) scale(1)"/>
 <use href="#todo" transform="translate(870 596) scale(1)"/>
 <line x1="52" x2="908" y1="618" y2="618" stroke="#2f2f2f"/>
 <text x="52" y="637" class="pri" font-size="14.5" font-weight="600">Add, edit and remove spots</text>
 <text x="52" y="654" class="sec" font-size="11.5">Duplicate check, removal can be undone</text>
-<use href="#todo" transform="translate(600 640) scale(1)"/>
+<use href="#next" transform="translate(600 640) scale(1)"/>
 <use href="#todo" transform="translate(690 640) scale(1)"/>
 <use href="#todo" transform="translate(780 640) scale(1)"/>
 <use href="#todo" transform="translate(870 640) scale(1)"/>
 <line x1="52" x2="908" y1="662" y2="662" stroke="#2f2f2f"/>
 <text x="52" y="681" class="pri" font-size="14.5" font-weight="600">Open and closed reports</text>
 <text x="52" y="698" class="sec" font-size="11.5">Expire in 4 hours or less, details rechecked</text>
-<use href="#todo" transform="translate(600 684) scale(1)"/>
+<use href="#next" transform="translate(600 684) scale(1)"/>
 <use href="#todo" transform="translate(690 684) scale(1)"/>
 <use href="#todo" transform="translate(780 684) scale(1)"/>
 <use href="#todo" transform="translate(870 684) scale(1)"/>
 <line x1="52" x2="908" y1="706" y2="706" stroke="#2f2f2f"/>
 <text x="52" y="725" class="pri" font-size="14.5" font-weight="600">Lists and filters</text>
 <text x="52" y="742" class="sec" font-size="11.5">Nearby, recent, open now, type, free</text>
-<use href="#todo" transform="translate(600 728) scale(1)"/>
+<use href="#next" transform="translate(600 728) scale(1)"/>
 <use href="#todo" transform="translate(690 728) scale(1)"/>
 <use href="#todo" transform="translate(780 728) scale(1)"/>
 <use href="#todo" transform="translate(870 728) scale(1)"/>
 <line x1="52" x2="908" y1="750" y2="750" stroke="#2f2f2f"/>
 <text x="52" y="769" class="pri" font-size="14.5" font-weight="600">Report a problem</text>
 <text x="52" y="786" class="sec" font-size="11.5">Goes to the Netlify dashboard</text>
-<use href="#todo" transform="translate(600 772) scale(1)"/>
+<use href="#next" transform="translate(600 772) scale(1)"/>
 <use href="#todo" transform="translate(690 772) scale(1)"/>
 <use href="#todo" transform="translate(780 772) scale(1)"/>
 <use href="#todo" transform="translate(870 772) scale(1)"/>
