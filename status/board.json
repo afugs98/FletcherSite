@@ -1,5 +1,5 @@
 {
-  "pill": "Live at odr.alecfuglem.com",
+  "pill": "Live, handed over to Fletcher",
   "pillState": "done",
   "phases": [
     [
@@ -113,8 +113,10 @@
     ]
   ],
   "needs": [
+    "Alec: give Fletcher repo access + local token",
     "Alec: keep or remove the Netlify badge",
-    "Fletcher: stylesheet, whenever it's ready"
+    "Either: try Near me on a phone",
+    "Fletcher: add the stylesheet"
   ],
   "later": [
     "Open the map on the user's location",

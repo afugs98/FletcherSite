@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 994" width="960" height="994" role="img" aria-labelledby="t d">
-<title id="t">ODR Finder status board</title><desc id="d">Live at odr.alecfuglem.com. Needs you: Alec: keep or remove the Netlify badge; Fletcher: stylesheet, whenever it's ready.</desc>
+<title id="t">ODR Finder status board</title><desc id="d">Live, handed over to Fletcher. Needs you: Alec: give Fletcher repo access + local token; Alec: keep or remove the Netlify badge; Either: try Near me on a phone; Fletcher: add the stylesheet.</desc>
 <!-- Generated from board.json by scripts/status-board.mjs. Edit the JSON, not this file. -->
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}.cap{font-size:11px;font-weight:600;letter-spacing:1.4px;fill:#9c9c9c}.pri{fill:#efefef}.sec{fill:#9c9c9c}.card{fill:#212121;stroke:#2f2f2f}</style>
 <defs>
@@ -14,8 +14,8 @@
 <text x="32" y="86" class="pri" font-size="30" font-weight="700">ODR Finder</text>
 <rect x="452" y="40" width="476" height="44" rx="22" fill="#212121" stroke="#0aac23" stroke-width="1.5"/>
 <use href="#done" transform="translate(478 62) scale(1)"/>
-<text x="498" y="67" class="pri" font-size="15" font-weight="600">Live at odr.alecfuglem.com</text>
-<text x="928" y="106" class="sec" font-size="12" text-anchor="end">Updated Dec 13, 2026, 2:30 PM Denver</text>
+<text x="498" y="67" class="pri" font-size="15" font-weight="600">Live, handed over to Fletcher</text>
+<text x="928" y="106" class="sec" font-size="12" text-anchor="end">Updated Dec 13, 2026, 2:35 PM Denver</text>
 <rect x="32" y="124" width="896" height="120" rx="14" class="card"/>
 <text x="52" y="150" class="cap" >PHASES</text>
 <line x1="120" x2="300" y1="184" y2="184" stroke="#0aac23" stroke-width="3"/>
@@ -130,9 +130,13 @@
 <rect x="32" y="772" width="440" height="190" rx="14" class="card"/>
 <text x="52" y="798" class="cap" >NEEDS YOU</text>
 <use href="#wait" transform="translate(62 824) scale(1)"/>
-<text x="82" y="829" class="pri" font-size="14">Alec: keep or remove the Netlify badge</text>
+<text x="82" y="829" class="pri" font-size="14">Alec: give Fletcher repo access + local token</text>
 <use href="#wait" transform="translate(62 852) scale(1)"/>
-<text x="82" y="857" class="pri" font-size="14">Fletcher: stylesheet, whenever it's ready</text>
+<text x="82" y="857" class="pri" font-size="14">Alec: keep or remove the Netlify badge</text>
+<use href="#wait" transform="translate(62 880) scale(1)"/>
+<text x="82" y="885" class="pri" font-size="14">Either: try Near me on a phone</text>
+<use href="#wait" transform="translate(62 908) scale(1)"/>
+<text x="82" y="913" class="pri" font-size="14">Fletcher: add the stylesheet</text>
 <rect x="488" y="772" width="440" height="190" rx="14" class="card"/>
 <text x="508" y="798" class="cap" >LATER PHASES</text>
 <use href="#later" transform="translate(518 824) scale(1)"/>
