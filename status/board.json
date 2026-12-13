@@ -1,0 +1,18 @@
+{
+  "pill": "Building the MVP",
+  "pillState": "next",
+  "phases": [["Plan","done","agreed"],["Build MVP","next","under way"],["Go live","todo",""],["Accounts + alerts","later",""],["Phone app","later",""]],
+  "tiles": [["LIVE SITE","todo","Not yet","odr.alecfuglem.com"],["GITHUB","done","Connected","afugs98/FletcherSite, nothing pushed"],["CHECKS","todo","Not run","types, build, API, browser"],["MAPBOX","wait","Token needed","paste it into .env"]],
+  "rows": [
+    ["Status board","This file, kept current as work moves","done","done","todo","later"],
+    ["Evergreen and Georgetown pins","Details checked on official pages","next","todo","todo","todo"],
+    ["Shared pin storage","Everyone sees the same spots","next","todo","todo","todo"],
+    ["Map and pins","Green open, red closed, gray no report","todo","todo","todo","todo"],
+    ["Add, edit and remove spots","Duplicate check, removal can be undone","todo","todo","todo","todo"],
+    ["Open and closed reports","Expire in 4 hours or less, details rechecked","todo","todo","todo","todo"],
+    ["Lists and filters","Nearby, recent, open now, type, free","todo","todo","todo","todo"],
+    ["Report a problem","Goes to the Netlify dashboard","todo","todo","todo","todo"]
+  ],
+  "needs": ["Alec: paste the local Mapbox token into .env","Fletcher: stylesheet, whenever it's ready"],
+  "later": ["Accounts, favorites and alerts","Official pins for parks departments","Events, RSVPs, other sports, phone app"]
+}
