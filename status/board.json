@@ -44,8 +44,8 @@
     [
       "CHECKS",
       "next",
-      "Server passed",
-      "interface checks come next"
+      "In browser",
+      "types, build and server passed"
     ],
     [
       "MAPBOX",
@@ -82,41 +82,41 @@
     [
       "Map and pins",
       "Green open, red closed, gray no report",
-      "next",
-      "todo",
-      "todo",
+      "done",
+      "wait",
+      "done",
       "todo"
     ],
     [
       "Add, edit and remove spots",
       "Duplicate check, removal can be undone",
+      "done",
       "next",
-      "todo",
-      "todo",
+      "done",
       "todo"
     ],
     [
       "Open and closed reports",
       "Expire in 4 hours or less, details rechecked",
+      "done",
       "next",
-      "todo",
-      "todo",
+      "done",
       "todo"
     ],
     [
       "Lists and filters",
       "Nearby, recent, open now, type, free",
+      "done",
       "next",
-      "todo",
-      "todo",
+      "done",
       "todo"
     ],
     [
       "Report a problem",
       "Goes to the Netlify dashboard",
+      "done",
       "next",
-      "todo",
-      "todo",
+      "done",
       "todo"
     ]
   ],

@@ -1,1 +1,19 @@
-<!doctype html><title>ODR Finder</title>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ODR Finder: outdoor ice open for skating</title>
+    <meta name="description" content="See which lakes and ponds are reported open for skating, and tell everyone else when you find good ice." />
+    <meta name="theme-color" content="#41b6e6" />
+    <link rel="icon" href="/star.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Netlify finds this form when it deploys. The visible form is ProblemForm in src/forms.tsx; keep the field names the same. -->
+    <form name="spot-problem" data-netlify="true" netlify-honeypot="website" hidden>
+      <input name="spot-name" /><input name="spot-id" /><input name="reason" /><textarea name="notes"></textarea><input name="website" />
+    </form>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
