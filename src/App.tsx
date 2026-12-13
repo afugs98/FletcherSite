@@ -136,8 +136,7 @@ export function App() {
   return (
     <div className="app">
       <header>
-        <h1>ODR Finder</h1>
-        <span className="stars" aria-hidden="true">{[0, 1, 2, 3].map((i) => <img key={i} src="/star.svg" alt="" />)}</span>
+        <h1><span>ODR</span> Finder</h1>
       </header>
       <main>
         <MapView ref={map} spots={mapSpots} now={now} selectedId={selectedId} me={me} placing={view.kind === 'place'} onSelect={openSpot}
@@ -152,7 +151,7 @@ export function App() {
           {view.kind === 'list' && <>
             <div className="list-head">
               <h2 tabIndex={-1}>Find ice</h2>
-              <button className="primary" disabled={!mapReady} onClick={() => setView({ kind: 'place' })}><Plus aria-hidden="true" />Add a spot</button>
+              <button className="primary" disabled={!mapReady} onClick={() => { setToast(null); setView({ kind: 'place' }) }}><Plus aria-hidden="true" />Add a spot</button>
             </div>
             <label className="search"><Search aria-hidden="true" /><input type="search" aria-label="Search spots by name" placeholder="Search spots by name" value={filters.text} onChange={(e) => setFilters({ ...filters, text: e.target.value })} /></label>
             <div className="chips" role="group" aria-label="Filters">

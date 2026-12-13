@@ -11,7 +11,6 @@ const o = []
 const card = (x, y, w, h) => o.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" class="card"/>`)
 
 o.push(t(32, 50, 'FLETCHER + ALEC', 'cap'), t(32, 86, 'ODR Finder', 'pri', 'font-size="30" font-weight="700"'))
-for (let i = 0; i < 4; i++) o.push(`<use href="#star" transform="translate(${212 + i * 24} 76)"/>`)
 const ring = { done: '#0aac23', next: '#41b6e6', wait: '#fbb315' }[b.pillState] ?? '#4d4d4d'
 o.push(`<rect x="452" y="40" width="476" height="44" rx="22" fill="#212121" stroke="${ring}" stroke-width="1.5"/>`, icon(b.pillState, 478, 62), t(498, 67, b.pill, 'pri', 'font-size="15" font-weight="600"'))
 o.push(t(928, 106, `Updated ${when} Denver`, 'sec', 'font-size="12" text-anchor="end"'))
@@ -41,7 +40,6 @@ if (!b.needs.length) o.push(icon('done', 62, needY + 54), t(82, needY + 59, 'Not
 b.needs.forEach((s, i) => o.push(icon('wait', 62, needY + 52 + i * 28), t(82, needY + 57 + i * 28, s, 'pri', 'font-size="14"')))
 card(488, needY, 440, footH); o.push(t(508, needY + 26, 'LATER PHASES', 'cap'))
 b.later.forEach((s, i) => o.push(icon('later', 518, needY + 52 + i * 28), t(538, needY + 57 + i * 28, s, 'pri', 'font-size="14"')))
-const star = Array.from({ length: 12 }, (_, i) => { const a = (i * Math.PI) / 6, r = i % 2 ? 4 : 10; return `${(Math.sin(a) * r).toFixed(2)},${(-Math.cos(a) * r).toFixed(2)}` }).join(' ')
 
 writeFileSync('status/StatusBoard.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 ${H}" width="960" height="${H}" role="img" aria-labelledby="t d">
 <title id="t">ODR Finder status board</title><desc id="d">${esc(b.pill)}. ${esc(b.needs.length ? 'Needs you: ' + b.needs.join('; ') : 'Nothing needs you right now')}.</desc>
@@ -53,7 +51,6 @@ writeFileSync('status/StatusBoard.svg', `<svg xmlns="http://www.w3.org/2000/svg"
 <g id="todo"><circle r="8" fill="none" stroke="#5a5a5a" stroke-width="2"/></g>
 <g id="later"><circle r="8" fill="none" stroke="#5a5a5a" stroke-width="2" stroke-dasharray="3 3"/></g>
 <g id="wait"><circle r="10" fill="#fbb315"/><path d="M0-5V1.2" stroke="#191919" stroke-width="2.4" stroke-linecap="round"/><circle cy="4.6" r="1.4" fill="#191919"/></g>
-<polygon id="star" points="${star}" fill="#e4002b"/>
 </defs>
 <rect width="960" height="${H}" rx="18" fill="#191919"/>
 ${o.join('\n')}

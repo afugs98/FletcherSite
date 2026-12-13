@@ -21,7 +21,7 @@ async function call<T>(path: string, method = 'GET', body?: unknown): Promise<T>
   }
   const data = await res.json().catch(() => null)
   if (!res.ok || !data) {
-    const error = new ApiError(data?.error ?? (res.status === 429 ? 'Too many changes at once. Wait a minute and try again.' : 'Something went wrong. Try again.'))
+    const error = new ApiError(data?.error ?? (res.status === 429 ? 'Too many changes at once. Wait a minute and try again.' : 'Something went wrong on our side.'))
     error.nearby = data?.nearby
     throw error
   }

@@ -3,8 +3,10 @@ import type { Map as MapboxMap, Marker } from 'mapbox-gl'
 import { statusOf, type Point, type Spot } from '../shared/spots.ts'
 
 const TOKEN = import.meta.env.VITE_MAPBOX_TOKEN as string | undefined
-// Denver at the right edge, with the foothill lakes in view.
-const START = { center: [-105.33, 39.7] as [number, number], zoom: 9.2 }
+// Denver and the foothills, with both launch lakes in view.
+const START = { center: [-105.45, 39.7] as [number, number], zoom: 9.2 }
+// On phones the panel covers the bottom half, so the map aims for the space above it.
+const isPhone = () => window.matchMedia('(max-width: 799px)').matches
 const STATUS_LABEL = { open: 'reported open', closed: 'reported closed or unsafe', none: 'no recent report' }
 const ICON = {
   open: '<path d="m9.5 16.5 4.5 4.5 8.5-9"/>',
@@ -49,6 +51,7 @@ export function MapView({ ref, spots, now, selectedId, me, placing, onSelect, on
         if (gone || !box.current) return
         const m = new mapboxgl.Map({ container: box.current, accessToken: TOKEN, style: 'mapbox://styles/mapbox/outdoors-v12', ...START, attributionControl: false })
         made = m
+        if (isPhone()) { m.setZoom(8.8); m.panBy([0, window.innerHeight * 0.2], { duration: 0 }) }
         m.addControl(new mapboxgl.AttributionControl({ compact: true }), 'top-left')
         m.addControl(new mapboxgl.NavigationControl({ showCompass: false }), 'top-right')
         m.on('error', (e) => {
@@ -56,7 +59,7 @@ export function MapView({ ref, spots, now, selectedId, me, placing, onSelect, on
           if (status === 401 || status === 403) setProblem('refused')
         })
         m.on('moveend', () => callbacks.current.onMove(m.getCenter()))
-        m.once('load', () => callbacks.current.onReady())
+        m.once('style.load', () => callbacks.current.onReady())
         setLib(() => mapboxgl)
         setMap(m)
       })
@@ -76,9 +79,7 @@ export function MapView({ ref, spots, now, selectedId, me, placing, onSelect, on
       return { lat, lng }
     },
     goTo: (p, zoom) => {
-      // On phones the panel covers the bottom, so aim for the space above it.
-      const phone = window.matchMedia('(max-width: 799px)').matches
-      map?.flyTo({ center: p, zoom: Math.max(zoom ?? 0, map.getZoom()), offset: [0, phone ? -window.innerHeight * 0.2 : 0], duration: 900 })
+      map?.flyTo({ center: p, zoom: Math.max(zoom ?? 0, map.getZoom()), offset: [0, isPhone() ? -window.innerHeight * 0.2 : 0], duration: 900 })
     },
   }), [map])
 
@@ -113,6 +114,11 @@ export function MapView({ ref, spots, now, selectedId, me, placing, onSelect, on
     el.setAttribute('aria-label', 'You are here')
     return () => { marker.remove() }
   }, [map, lib, me])
+
+  useEffect(() => {
+    // Bring what was in view above the panel under the placement pin.
+    if (map && placing && isPhone()) map.panBy([0, -window.innerHeight * 0.2], { duration: 300 })
+  }, [map, placing])
 
   return (
     <div className="map" data-placing={placing || undefined}>

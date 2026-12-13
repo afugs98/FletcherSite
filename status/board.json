@@ -1,6 +1,6 @@
 {
-  "pill": "Building the MVP",
-  "pillState": "next",
+  "pill": "MVP built and tested, ready to deploy",
+  "pillState": "done",
   "phases": [
     [
       "Plan",
@@ -9,13 +9,13 @@
     ],
     [
       "Build MVP",
-      "next",
-      "under way"
+      "done",
+      "done"
     ],
     [
       "Go live",
-      "todo",
-      ""
+      "wait",
+      "needs Alec"
     ],
     [
       "Accounts + alerts",
@@ -31,8 +31,8 @@
   "tiles": [
     [
       "LIVE SITE",
-      "todo",
-      "Not yet",
+      "wait",
+      "Ready to deploy",
       "odr.alecfuglem.com"
     ],
     [
@@ -43,15 +43,15 @@
     ],
     [
       "CHECKS",
-      "next",
-      "In browser",
-      "types, build and server passed"
+      "done",
+      "Passed",
+      "types, build, API, phone, desktop"
     ],
     [
       "MAPBOX",
-      "wait",
-      "Token needed",
-      "paste it into .env"
+      "done",
+      "Local works",
+      "live token goes in Netlify"
     ]
   ],
   "rows": [
@@ -83,7 +83,7 @@
       "Map and pins",
       "Green open, red closed, gray no report",
       "done",
-      "wait",
+      "done",
       "done",
       "todo"
     ],
@@ -91,7 +91,7 @@
       "Add, edit and remove spots",
       "Duplicate check, removal can be undone",
       "done",
-      "next",
+      "done",
       "done",
       "todo"
     ],
@@ -99,7 +99,7 @@
       "Open and closed reports",
       "Expire in 4 hours or less, details rechecked",
       "done",
-      "next",
+      "done",
       "done",
       "todo"
     ],
@@ -107,21 +107,23 @@
       "Lists and filters",
       "Nearby, recent, open now, type, free",
       "done",
-      "next",
+      "done",
       "done",
       "todo"
     ],
     [
       "Report a problem",
-      "Goes to the Netlify dashboard",
+      "Sending can only be tested once live",
       "done",
-      "next",
+      "later",
       "done",
       "todo"
     ]
   ],
   "needs": [
-    "Alec: paste the local Mapbox token into .env",
+    "Alec: connect the repo in Netlify",
+    "Alec: add the live token, then the domain",
+    "Alec: turn on forms, then deploy again",
     "Fletcher: stylesheet, whenever it's ready"
   ],
   "later": [
