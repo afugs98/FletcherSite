@@ -4,12 +4,12 @@ import { currentReport, metersBetween, SIZES, statusOf, VENUE_TYPES, YES_NO, typ
 import { api, ApiError } from './api.ts'
 import { Disclaimer } from './fields.tsx'
 import { ago, distance, feeText, statusLine, summary } from './format.ts'
-import { AddForm, EditForm, ProblemForm, ReportForm } from './forms.tsx'
+import { AddForm, EditForm, ReportForm } from './forms.tsx'
 import { MapView, type MapHandle } from './MapView.tsx'
 
 type View =
   | { kind: 'list' }
-  | { kind: 'spot' | 'report' | 'edit' | 'problem'; id: string }
+  | { kind: 'spot' | 'report' | 'edit'; id: string }
   | { kind: 'place' }
   | { kind: 'add'; point: Point }
 const DENVER: Point = { lat: 39.7392, lng: -104.9903 }
@@ -130,7 +130,7 @@ export function App() {
   const toggle = (key: 'open' | 'free' | 'accessible', label: string) => (
     <button className="chip" aria-pressed={filters[key]} onClick={() => setFilters({ ...filters, [key]: !filters[key] })}>{label}</button>
   )
-  const isForm = view.kind === 'add' || view.kind === 'report' || view.kind === 'edit' || view.kind === 'problem'
+  const isForm = view.kind === 'add' || view.kind === 'report' || view.kind === 'edit'
   const mapSpots = selected && !shown.includes(selected) ? [...shown, selected] : shown
 
   return (
@@ -198,7 +198,6 @@ export function App() {
           {view.kind === 'spot' && selected && <SpotView key={selected.id} spot={selected} now={now} onBack={openList} onRemove={() => remove(selected)} go={(kind) => setView({ kind, id: selected.id })} />}
           {view.kind === 'report' && selected && <ReportForm spot={selected} now={now} onBack={() => openSpot(selected.id)} onDone={saved('Report posted. Thanks for checking.')} />}
           {view.kind === 'edit' && selected && <EditForm spot={selected} onBack={() => openSpot(selected.id)} onDone={saved('Changes saved.')} />}
-          {view.kind === 'problem' && selected && <ProblemForm spot={selected} onBack={() => openSpot(selected.id)} onDone={() => { openSpot(selected.id); setToast({ text: "Sent. We'll take a look." }) }} />}
         </aside>
         <div className="toast" role="status">{toast && <p>{toast.text}{toast.undo && <button onClick={() => { toast.undo?.(); setToast(null) }}>Undo</button>}</p>}</div>
       </main>
@@ -207,7 +206,7 @@ export function App() {
 }
 
 function SpotView({ spot, now, onBack, onRemove, go }: {
-  spot: Spot; now: number; onBack: () => void; onRemove: () => void; go: (kind: 'report' | 'edit' | 'problem') => void
+  spot: Spot; now: number; onBack: () => void; onRemove: () => void; go: (kind: 'report' | 'edit') => void
 }) {
   const [confirming, setConfirming] = useState(false)
   const current = currentReport(spot, now)
@@ -236,7 +235,6 @@ function SpotView({ spot, now, onBack, onRemove, go }: {
       </p>
       <div className="actions small">
         <button onClick={() => go('edit')}>Edit details</button>
-        <button onClick={() => go('problem')}>Report a problem</button>
         {confirming ? <><button className="danger" onClick={onRemove}>Yes, remove for everyone</button><button onClick={() => setConfirming(false)}>Keep it</button></> : <button onClick={() => setConfirming(true)}>Remove</button>}
       </div>
     </article>

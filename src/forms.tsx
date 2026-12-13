@@ -102,28 +102,3 @@ export function AddForm({ point, spots, onDone, onBack, onOpen }: {
     </Form>
   )
 }
-
-const REASONS = ['Shown open but it is closed or unsafe', 'Wrong name, place or details', 'Duplicate spot', 'Not public property', 'Something else']
-
-export function ProblemForm({ spot, onDone, onBack }: { spot: Spot; onDone: () => void; onBack: () => void }) {
-  const [reason, setReason] = useState('')
-  const [notes, setNotes] = useState('')
-  const [website, setWebsite] = useState('')
-  const { busy, error, save } = useSave<void>(onDone)
-  const send = async () => {
-    // Field names must match the hidden "spot-problem" form in index.html.
-    const body = new URLSearchParams({ 'form-name': 'spot-problem', 'spot-name': spot.name, 'spot-id': spot.id, reason, notes, website })
-    const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body }).catch(() => null)
-    if (!res?.ok) throw new ApiError("Your report didn't go through. Try again in a minute.")
-  }
-  return (
-    <Form title={`Report a problem with ${spot.name}`} submit="Send" busy={busy} error={error} onBack={onBack} onSubmit={() => save(send)}>
-      <p>This goes to the people who run ODR Finder. If the ice is dangerous right now, also post a "Closed or unsafe" report so others see it.</p>
-      <label className="text"><span>What's wrong?</span>
-        <select required value={reason} onChange={(e) => setReason(e.target.value)}><option value="" disabled>Choose a reason</option>{REASONS.map((r) => <option key={r}>{r}</option>)}</select>
-      </label>
-      <Text label="Details (optional)" value={notes} onChange={setNotes} max={600} long />
-      <label className="trap" aria-hidden="true">Leave this empty<input tabIndex={-1} autoComplete="off" value={website} onChange={(e) => setWebsite(e.target.value)} /></label>
-    </Form>
-  )
-}

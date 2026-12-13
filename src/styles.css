@@ -118,7 +118,6 @@ article > p { overflow-wrap: anywhere; }
 .check { display: flex; gap: 12px; align-items: flex-start; padding: 12px; border-radius: 8px; background: var(--blue-soft); cursor: pointer; }
 .check input { width: 22px; height: 22px; margin: 0; flex: none; accent-color: var(--blue-deep); }
 .error { color: var(--closed); font-weight: 600; }
-.trap { position: absolute; left: -9999px; }
 .toast { position: absolute; inset: 12px 12px auto; z-index: 4; display: grid; justify-items: center; pointer-events: none; }
 .toast p { display: flex; align-items: center; gap: 16px; max-width: 480px; padding: 12px 16px; border-radius: 8px; background: var(--ink); color: #fff; pointer-events: auto; }
 .toast button { min-height: 32px; padding: 2px 10px; background: none; color: #fff; border-color: #fff; }

@@ -42,6 +42,5 @@ Pushing to `main` deploys the site once it's connected.
 1. Import this repo as a new Netlify project. Build settings come from `netlify.toml`.
 2. Add the environment variable `VITE_MAPBOX_TOKEN` with the live token. It's built into the site, so if you add or change it after a deploy, deploy again.
 3. Add the domain `odr.alecfuglem.com`.
-4. Turn on form detection under Forms, then deploy again. Add an email notification for the `spot-problem` form.
 
-The live token only works on the official address, so the map stays blank on Netlify's own `.netlify.app` and preview addresses. Preview deploys use separate test pins.
+The map only loads on addresses the live Mapbox token allows: the official domain and the site's main `.netlify.app` address. Preview deploys have their own addresses, so their maps stay blank, and they use separate test pins.

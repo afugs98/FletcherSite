@@ -110,23 +110,16 @@
       "done",
       "done",
       "todo"
-    ],
-    [
-      "Report a problem",
-      "Sending can only be tested once live",
-      "done",
-      "later",
-      "done",
-      "todo"
     ]
   ],
   "needs": [
     "Alec: connect the repo in Netlify",
     "Alec: add the live token, then the domain",
-    "Alec: turn on forms, then deploy again",
     "Fletcher: stylesheet, whenever it's ready"
   ],
   "later": [
+    "Open the map on the user's location",
+    "Report a bad pin for review",
     "Accounts, favorites and alerts",
     "Official pins for parks departments",
     "Events, RSVPs, other sports, phone app"

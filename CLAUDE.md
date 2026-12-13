@@ -18,7 +18,9 @@ Map of natural ice on public property where people report what's open for skatin
 
 ## MVP limits (temporary)
 - No accounts: anyone can add, edit or remove. Removing hides a spot; the data stays so it can be restored.
-- Once accounts exist: only the creator, a verified land owner, or a site admin can remove a spot. Others report a problem for review.
+- Once accounts exist: only the creator, a verified land owner, or a site admin can remove a spot. Others report a problem for review (the report form was cut from the MVP on purpose).
 
 ## Later phases
+Open the map on the user's own location (for now it opens on Denver and the foothills, with a "Near me" button); reporting a bad pin for review.
+
 Accounts, favorites and alerts (email/phone); official pins for parks departments; pickup games, events and RSVPs; other sports in warm months; reservations (paid tier); phone app; minimum age and parent accounts.

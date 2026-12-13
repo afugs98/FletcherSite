@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1010" width="960" height="1010" role="img" aria-labelledby="t d">
-<title id="t">ODR Finder status board</title><desc id="d">MVP built and tested, ready to deploy. Needs you: Alec: connect the repo in Netlify; Alec: add the live token, then the domain; Alec: turn on forms, then deploy again; Fletcher: stylesheet, whenever it's ready.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 994" width="960" height="994" role="img" aria-labelledby="t d">
+<title id="t">ODR Finder status board</title><desc id="d">MVP built and tested, ready to deploy. Needs you: Alec: connect the repo in Netlify; Alec: add the live token, then the domain; Fletcher: stylesheet, whenever it's ready.</desc>
 <!-- Generated from board.json by scripts/status-board.mjs. Edit the JSON, not this file. -->
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}.cap{font-size:11px;font-weight:600;letter-spacing:1.4px;fill:#9c9c9c}.pri{fill:#efefef}.sec{fill:#9c9c9c}.card{fill:#212121;stroke:#2f2f2f}</style>
 <defs>
@@ -9,13 +9,13 @@
 <g id="later"><circle r="8" fill="none" stroke="#5a5a5a" stroke-width="2" stroke-dasharray="3 3"/></g>
 <g id="wait"><circle r="10" fill="#fbb315"/><path d="M0-5V1.2" stroke="#191919" stroke-width="2.4" stroke-linecap="round"/><circle cy="4.6" r="1.4" fill="#191919"/></g>
 </defs>
-<rect width="960" height="1010" rx="18" fill="#191919"/>
+<rect width="960" height="994" rx="18" fill="#191919"/>
 <text x="32" y="50" class="cap" >FLETCHER + ALEC</text>
 <text x="32" y="86" class="pri" font-size="30" font-weight="700">ODR Finder</text>
 <rect x="452" y="40" width="476" height="44" rx="22" fill="#212121" stroke="#0aac23" stroke-width="1.5"/>
 <use href="#done" transform="translate(478 62) scale(1)"/>
 <text x="498" y="67" class="pri" font-size="15" font-weight="600">MVP built and tested, ready to deploy</text>
-<text x="928" y="106" class="sec" font-size="12" text-anchor="end">Updated Dec 13, 2026, 2:16 PM Denver</text>
+<text x="928" y="106" class="sec" font-size="12" text-anchor="end">Updated Dec 13, 2026, 2:20 PM Denver</text>
 <rect x="32" y="124" width="896" height="120" rx="14" class="card"/>
 <text x="52" y="150" class="cap" >PHASES</text>
 <line x1="120" x2="300" y1="184" y2="184" stroke="#0aac23" stroke-width="3"/>
@@ -62,7 +62,7 @@
 <use href="#done" transform="translate(746 316) scale(1.2)"/>
 <text x="766" y="322" class="pri" font-size="18" font-weight="700">Local works</text>
 <text x="736" y="344" class="sec" font-size="11">live token goes in Netlify</text>
-<rect x="32" y="372" width="896" height="428" rx="14" class="card"/>
+<rect x="32" y="372" width="896" height="384" rx="14" class="card"/>
 <text x="52" y="398" class="cap" >WORK</text>
 <use href="#done" transform="translate(440 394) scale(0.9)"/>
 <text x="455" y="398" class="sec" font-size="12">Done</text>
@@ -127,29 +127,24 @@
 <use href="#done" transform="translate(690 728) scale(1)"/>
 <use href="#done" transform="translate(780 728) scale(1)"/>
 <use href="#todo" transform="translate(870 728) scale(1)"/>
-<line x1="52" x2="908" y1="750" y2="750" stroke="#2f2f2f"/>
-<text x="52" y="769" class="pri" font-size="14.5" font-weight="600">Report a problem</text>
-<text x="52" y="786" class="sec" font-size="11.5">Sending can only be tested once live</text>
-<use href="#done" transform="translate(600 772) scale(1)"/>
-<use href="#later" transform="translate(690 772) scale(1)"/>
-<use href="#done" transform="translate(780 772) scale(1)"/>
-<use href="#todo" transform="translate(870 772) scale(1)"/>
-<rect x="32" y="816" width="440" height="162" rx="14" class="card"/>
-<text x="52" y="842" class="cap" >NEEDS YOU</text>
-<use href="#wait" transform="translate(62 868) scale(1)"/>
-<text x="82" y="873" class="pri" font-size="14">Alec: connect the repo in Netlify</text>
-<use href="#wait" transform="translate(62 896) scale(1)"/>
-<text x="82" y="901" class="pri" font-size="14">Alec: add the live token, then the domain</text>
-<use href="#wait" transform="translate(62 924) scale(1)"/>
-<text x="82" y="929" class="pri" font-size="14">Alec: turn on forms, then deploy again</text>
-<use href="#wait" transform="translate(62 952) scale(1)"/>
-<text x="82" y="957" class="pri" font-size="14">Fletcher: stylesheet, whenever it's ready</text>
-<rect x="488" y="816" width="440" height="162" rx="14" class="card"/>
-<text x="508" y="842" class="cap" >LATER PHASES</text>
-<use href="#later" transform="translate(518 868) scale(1)"/>
-<text x="538" y="873" class="pri" font-size="14">Accounts, favorites and alerts</text>
-<use href="#later" transform="translate(518 896) scale(1)"/>
-<text x="538" y="901" class="pri" font-size="14">Official pins for parks departments</text>
-<use href="#later" transform="translate(518 924) scale(1)"/>
-<text x="538" y="929" class="pri" font-size="14">Events, RSVPs, other sports, phone app</text>
+<rect x="32" y="772" width="440" height="190" rx="14" class="card"/>
+<text x="52" y="798" class="cap" >NEEDS YOU</text>
+<use href="#wait" transform="translate(62 824) scale(1)"/>
+<text x="82" y="829" class="pri" font-size="14">Alec: connect the repo in Netlify</text>
+<use href="#wait" transform="translate(62 852) scale(1)"/>
+<text x="82" y="857" class="pri" font-size="14">Alec: add the live token, then the domain</text>
+<use href="#wait" transform="translate(62 880) scale(1)"/>
+<text x="82" y="885" class="pri" font-size="14">Fletcher: stylesheet, whenever it's ready</text>
+<rect x="488" y="772" width="440" height="190" rx="14" class="card"/>
+<text x="508" y="798" class="cap" >LATER PHASES</text>
+<use href="#later" transform="translate(518 824) scale(1)"/>
+<text x="538" y="829" class="pri" font-size="14">Open the map on the user's location</text>
+<use href="#later" transform="translate(518 852) scale(1)"/>
+<text x="538" y="857" class="pri" font-size="14">Report a bad pin for review</text>
+<use href="#later" transform="translate(518 880) scale(1)"/>
+<text x="538" y="885" class="pri" font-size="14">Accounts, favorites and alerts</text>
+<use href="#later" transform="translate(518 908) scale(1)"/>
+<text x="538" y="913" class="pri" font-size="14">Official pins for parks departments</text>
+<use href="#later" transform="translate(518 936) scale(1)"/>
+<text x="538" y="941" class="pri" font-size="14">Events, RSVPs, other sports, phone app</text>
 </svg>
