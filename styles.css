@@ -1,0 +1,54 @@
+h1 {
+    color: red;
+    font-family: 'new amsterdam';
+    font-size: 30px;
+    font-weight: 700;
+  }
+  h2 {
+    font-weight: 500;
+    font-size: 18px;
+    font-family: Kanit;
+  }
+  .container {
+    border: 2px solid;
+    color: grey;
+    margin: 10px auto;
+  }
+  .color-panel {
+    color: #ffffff;
+    display: inline-block;
+    text-align: center;
+    width: 32%;
+    margin: 10px auto;
+  }
+  .blue {
+    background-color: #41B6E6;
+  }
+  .grey {
+    background-color: #B0B0B0;
+  }
+  .red {
+    background-color: #E4002B;
+  }
+  .font-label {
+    font-size: 17px;
+  }
+  .new-amsterdam {
+    font-family: 'new amsterdam';
+  }
+  .italic {
+    font-style: italic;
+  }
+  .bold {
+    font-weight: bold;
+  }
+  .font-panel {
+    display: inline-block;
+    margin: 10px;
+  }
+  .kanit {
+    font-family: 'kanit';
+  }
+  .style-panel {
+    font-family: 'kanit';
+  }
